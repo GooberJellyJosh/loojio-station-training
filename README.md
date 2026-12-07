@@ -39,16 +39,16 @@ Each game is one station. A new hire practices here before working the real one,
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/13-game-pizza.png" alt="Pizza-matic, the pizza station game"><br><b>Pizza-matic</b> · pizza station</td>
-    <td width="50%"><img src="docs/screenshots/14-game-garnish.png" alt="Garnish Game, the expo line game"><br><b>Garnish Game</b> · expo line</td>
+    <td width="50%"><img width="390" src="docs/screenshots/13-game-pizza.png" alt="Pizza-matic, the pizza station game"><br><b>Pizza-matic</b> · pizza station</td>
+    <td width="50%"><img width="390" src="docs/screenshots/14-game-garnish.png" alt="Garnish Game, the expo line game"><br><b>Garnish Game</b> · expo line</td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/15-game-bar.png" alt="Bar Trainer, the bar game"><br><b>Bar Trainer</b> · bar</td>
-    <td width="50%"><img src="docs/screenshots/16-game-pasta.png" alt="Pasta Station, the stove game"><br><b>Pasta Station</b> · the stove game for the pasta station, in progress</td>
+    <td width="50%"><img width="390" src="docs/screenshots/15-game-bar.png" alt="Bar Trainer, the bar game"><br><b>Bar Trainer</b> · bar</td>
+    <td width="50%"><img width="390" src="docs/screenshots/16-game-pasta.png" alt="Pasta Station, the stove game"><br><b>Pasta Station</b> · the stove game for the pasta station, in progress</td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/17-game-host.png" alt="Host Rush, the host stand game"><br><b>Host Rush</b> · host stand, in progress</td>
-    <td width="50%"><img src="docs/screenshots/18-game-food-truck.png" alt="Food Truck, the plating game"><br><b>Food Truck</b> · building each plate to order</td>
+    <td width="50%"><img width="390" src="docs/screenshots/17-game-host.png" alt="Host Rush, the host stand game"><br><b>Host Rush</b> · host stand, in progress</td>
+    <td width="50%"><img width="390" src="docs/screenshots/18-game-food-truck.png" alt="Food Truck, the plating game"><br><b>Food Truck</b> · building each plate to order</td>
   </tr>
 </table>
 
@@ -58,12 +58,12 @@ What a manager or chef reads before putting someone on a station.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/04-training-statistics.png" alt="Training statistics for the team"><br><b>Training statistics</b> · the whole team: finished, overdue, practice time</td>
-    <td width="50%"><img src="docs/screenshots/05-person-record.png" alt="One person's training record"><br><b>One person</b> · what they were assigned and how much they practiced</td>
+    <td width="50%"><img width="390" src="docs/screenshots/04-training-statistics.png" alt="Training statistics for the team"><br><b>Training statistics</b> · the whole team: finished, overdue, practice time</td>
+    <td width="50%"><img width="390" src="docs/screenshots/05-person-record.png" alt="One person's training record"><br><b>One person</b> · what they were assigned and how much they practiced</td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/06-person-practice-by-game.png" alt="One person's practice in each station game"><br><b>Practice by station game</b> · sessions, time and accuracy for each game</td>
-    <td width="50%"><img src="docs/screenshots/07-results.png" alt="Results for curriculums and quizzes"><br><b>Results</b> · who has finished each curriculum and quiz</td>
+    <td width="50%"><img width="390" src="docs/screenshots/06-person-practice-by-game.png" alt="One person's practice in each station game"><br><b>Practice by station game</b> · sessions, time and accuracy for each game</td>
+    <td width="50%"><img width="390" src="docs/screenshots/07-results.png" alt="Results for curriculums and quizzes"><br><b>Results</b> · who has finished each curriculum and quiz</td>
   </tr>
 </table>
 
@@ -71,12 +71,12 @@ What a manager or chef reads before putting someone on a station.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/02-assign-training.png" alt="Assign Training by role"><br><b>Assign Training</b> · a role's curriculums go to everyone who holds the role</td>
-    <td width="50%"><img src="docs/screenshots/03-curriculums.png" alt="The list of curriculums"><br><b>Curriculums</b> · an ordered list of courses, quizzes and station games per role</td>
+    <td width="50%"><img width="390" src="docs/screenshots/02-assign-training.png" alt="Assign Training by role"><br><b>Assign Training</b> · a role's curriculums go to everyone who holds the role</td>
+    <td width="50%"><img width="390" src="docs/screenshots/03-curriculums.png" alt="The list of curriculums"><br><b>Curriculums</b> · an ordered list of courses, quizzes and station games per role</td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/08-manage-games.png" alt="Setting up the games"><br><b>Games set-up</b> · a manager chooses the games and the dishes each one deals</td>
-    <td width="50%"><img src="docs/screenshots/01-management-home.png" alt="The Management page"><br><b>Management</b> · training this week, and who is overdue</td>
+    <td width="50%"><img width="390" src="docs/screenshots/08-manage-games.png" alt="Setting up the games"><br><b>Games set-up</b> · a manager chooses the games and the dishes each one deals</td>
+    <td width="50%"><img width="390" src="docs/screenshots/01-management-home.png" alt="The Management page"><br><b>Management</b> · training this week, and who is overdue</td>
   </tr>
 </table>
 
@@ -84,8 +84,8 @@ What a manager or chef reads before putting someone on a station.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/09-liz-drafts.png" alt="The page where a manager reviews Liz's drafts"><br><b>Liz's drafts</b> · nothing an AI writes reaches staff until a manager approves it here</td>
-    <td width="50%"><img src="docs/screenshots/10-liz-panel.png" alt="Liz's help panel"><br><b>Liz</b> · answers how-to questions from inside the app</td>
+    <td width="50%"><img width="390" src="docs/screenshots/09-liz-drafts.png" alt="The page where a manager reviews Liz's drafts"><br><b>Liz's drafts</b> · nothing an AI writes reaches staff until a manager approves it here</td>
+    <td width="50%"><img width="390" src="docs/screenshots/10-liz-panel.png" alt="Liz's help panel"><br><b>Liz</b> · answers how-to questions from inside the app</td>
   </tr>
 </table>
 
@@ -93,8 +93,8 @@ What a manager or chef reads before putting someone on a station.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/11-training-home.png" alt="A person's Training home"><br><b>Training home</b> · what is assigned to you and what to practice</td>
-    <td width="50%"><img src="docs/screenshots/12-games-menu.png" alt="The games menu"><br><b>Games</b> · Learning mode and the mini games</td>
+    <td width="50%"><img width="390" src="docs/screenshots/11-training-home.png" alt="A person's Training home"><br><b>Training home</b> · what is assigned to you and what to practice</td>
+    <td width="50%"><img width="390" src="docs/screenshots/12-games-menu.png" alt="The games menu"><br><b>Games</b> · Learning mode and the mini games</td>
   </tr>
 </table>
 
