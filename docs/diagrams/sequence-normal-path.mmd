@@ -1,0 +1,35 @@
+sequenceDiagram
+    autonumber
+    actor Manager
+    participant Liz as Liz (AI assistant)
+    participant Model as Model provider
+    participant Review as Draft review
+    participant Assign as Assign Training
+    actor Hire as New hire
+    participant Game as Station game
+    participant Stats as Training statistics
+
+    rect rgb(245, 245, 245)
+        Note over Manager,Review: Set-up: the menu becomes training material
+        Manager->>Liz: Gives the menu and asks for set-up
+        Liz->>Model: The request and the tool list
+        Model-->>Liz: Tool calls: save cards
+        Liz->>Review: Cards saved as drafts
+        Note over Liz: Drafts only. Staff and games cannot see them.
+    end
+
+    rect rgb(251, 233, 238)
+        Note over Manager,Assign: The control point
+        Manager->>Review: Approves each card and confirms its allergens
+        Review-->>Game: Approved cards are dealt by the station games
+        Manager->>Assign: Publishes a curriculum and gives it to a role
+    end
+
+    rect rgb(245, 245, 245)
+        Note over Assign,Stats: Training and the record
+        Assign-->>Hire: The curriculum is assigned when they join the role
+        Hire->>Game: Practices the station in Learning mode
+        Game->>Stats: Every session and answer is recorded
+        Manager->>Stats: Opens the person before putting them on a station
+        Stats-->>Manager: Sessions, time, accuracy and misses per station
+    end

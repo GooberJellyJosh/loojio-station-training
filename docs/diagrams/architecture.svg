@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 700" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="te" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#4a4a4a"/></marker>
+    <marker id="ts" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M10,0 L0,4 L10,8 z" fill="#4a4a4a"/></marker>
+    <marker id="ke" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="14" refX="13" refY="7" orient="auto"><path d="M0,0 L15,7 L0,14 z" fill="#3a0c1a"/></marker>
+    <style>
+      .el { fill:#fff; stroke:#8a1c3c; stroke-width:1.8; }
+      .cp { fill:#fbe9ee; stroke:#8a1c3c; stroke-width:2.6; }
+      .out { fill:#f6f6f6; stroke:#777; stroke-width:1.4; stroke-dasharray:5 4; }
+      .gm { fill:#fff; stroke:#9a8a3a; stroke-width:1.4; }
+      .sn { font-size:11.5px; font-weight:700; fill:#7d1935; text-anchor:middle; letter-spacing:.3px; }
+      .ln { font-size:11px; fill:#2e2e2e; text-anchor:middle; }
+      .pn { font-size:11.5px; font-weight:700; fill:#2e2e2e; text-anchor:middle; }
+      .al { font-size:10.5px; fill:#444; }
+      .thin { stroke:#4a4a4a; stroke-width:1.5; fill:none; }
+      .thick { stroke:#3a0c1a; stroke-width:4.5; fill:none; }
+      .dash { stroke:#4a4a4a; stroke-width:1.5; fill:none; stroke-dasharray:5 4; }
+    </style>
+  </defs>
+  <rect width="1280" height="700" fill="#fff"/>
+  <text x="640" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#7d1935">CASE AND WORKFLOW INTELLIGENCE PIPELINE — STATION TRAINING IN LOOJIO</text>
+  <text x="640" y="56" text-anchor="middle" font-size="12" fill="#555">Standard element names are in capitals. The Loojio part that plays each role is written underneath.</text>
+
+  <rect x="185" y="90" width="865" height="480" rx="10" fill="#fff" stroke="#8a1c3c" stroke-width="3"/>
+  <path d="M185,128 V100 a10,10 0 0 1 10,-10 H1040 a10,10 0 0 1 10,10 V128 z" fill="#8a1c3c"/>
+  <text x="617" y="115" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" letter-spacing=".5">CASE AND WORKFLOW INTELLIGENCE PIPELINE</text>
+
+  <rect class="el" x="20" y="240" width="140" height="100" rx="6"/>
+  <text class="sn" x="90" y="268">CASE TRIGGER</text>
+  <text class="ln" x="90" y="294">A new hire joins</text>
+  <text class="ln" x="90" y="309">or gains a role</text>
+
+  <rect class="el" x="210" y="240" width="170" height="100" rx="6"/>
+  <text class="sn" x="295" y="262">CASE INTAKE</text><text class="sn" x="295" y="277">SERVICE</text>
+  <text class="ln" x="295" y="302">Assign Training</text><text class="ln" x="295" y="317">auto-assign by role</text>
+
+  <rect class="el" x="410" y="240" width="170" height="100" rx="6"/>
+  <text class="sn" x="495" y="260">CASE RECORD +</text><text class="sn" x="495" y="274">STATE STORE</text>
+  <text class="ln" x="495" y="295">Assignments</text><text class="ln" x="495" y="310">Game sessions, answers</text><text class="ln" x="495" y="325">Quiz attempts</text>
+
+  <rect class="el" x="610" y="240" width="170" height="100" rx="6"/>
+  <text class="sn" x="695" y="260">WORKFLOW</text><text class="sn" x="695" y="274">ORCHESTRATOR</text>
+  <text class="ln" x="695" y="295">Curriculum: the ordered</text><text class="ln" x="695" y="310">courses, quizzes and</text><text class="ln" x="695" y="325">station games for a role</text>
+
+  <rect class="el" x="810" y="240" width="170" height="100" rx="6"/>
+  <text class="sn" x="895" y="262">TASK + QUEUE</text><text class="sn" x="895" y="277">SERVICE</text>
+  <text class="ln" x="895" y="302">Training home: each</text><text class="ln" x="895" y="317">person's next items</text>
+
+  <rect class="el" x="560" y="142" width="270" height="66" rx="6"/>
+  <text class="sn" x="695" y="162">GENAI: LIZ, THE SET-UP ASSISTANT</text>
+  <text class="ln" x="695" y="179">in: the menu and a manager's request</text>
+  <text class="ln" x="695" y="195">out: drafts only · a manager approves</text>
+
+  <rect class="out" x="1090" y="150" width="160" height="50" rx="6"/>
+  <text class="pn" x="1170" y="171">Model provider</text><text class="ln" x="1170" y="187">outside Loojio</text>
+
+  <rect class="el" x="1090" y="240" width="160" height="100" rx="6"/>
+  <text class="sn" x="1170" y="262">COMPLETED CASE /</text><text class="sn" x="1170" y="277">ESCALATION</text>
+  <text class="ln" x="1170" y="302">Curriculum finished,</text><text class="ln" x="1170" y="317">or overdue flagged</text>
+
+  <rect class="el" x="440" y="420" width="140" height="100" rx="6"/>
+  <text class="sn" x="510" y="442">DEADLINE +</text><text class="sn" x="510" y="457">SLA MONITOR</text>
+  <text class="ln" x="510" y="482">Due dates</text><text class="ln" x="510" y="497">Soon / overdue reminders</text>
+
+  <rect class="cp" x="660" y="420" width="170" height="100" rx="6"/>
+  <text class="sn" x="745" y="442">HUMAN WORKBENCH</text>
+  <text class="ln" x="745" y="465">Draft review</text><text class="ln" x="745" y="480">Training statistics</text>
+  <text class="ln" x="745" y="499" font-weight="700">the control point</text>
+
+  <rect class="el" x="860" y="420" width="170" height="100" rx="6"/>
+  <text class="sn" x="945" y="442">OUTCOME +</text><text class="sn" x="945" y="457">AUDIT RECORD</text>
+  <text class="ln" x="945" y="482">Results per station game</text><text class="ln" x="945" y="497">Who approved each draft</text>
+
+  <line class="thin" x1="160" y1="290" x2="209" y2="290" marker-end="url(#te)"/>
+  <line class="thin" x1="380" y1="290" x2="409" y2="290" marker-end="url(#te)"/>
+  <line class="thin" x1="580" y1="290" x2="609" y2="290" marker-end="url(#te)"/>
+  <line class="thin" x1="780" y1="290" x2="809" y2="290" marker-end="url(#te)"/>
+  <line class="thin" x1="980" y1="290" x2="1089" y2="290" marker-end="url(#te)"/>
+  <line class="thin" x1="695" y1="209" x2="695" y2="239" marker-start="url(#ts)" marker-end="url(#te)"/>
+  <line class="dash" x1="831" y1="175" x2="1089" y2="175" marker-start="url(#ts)" marker-end="url(#te)"/>
+  <text class="al" x="960" y="167" text-anchor="middle">prompt out, tool calls back</text>
+
+  <line class="thin" x1="510" y1="341" x2="510" y2="419" marker-start="url(#ts)" marker-end="url(#te)"/>
+  <text class="al" x="518" y="376">what is due,</text><text class="al" x="518" y="389">what is done</text>
+
+  <path class="thin" d="M580,470 H640 V341" marker-end="url(#te)"/>
+  <text class="al" x="648" y="374" font-weight="700">HANDOFF / EXCEPTION</text>
+  <text class="al" x="648" y="388">overdue training</text>
+
+  <line class="thin" x1="820" y1="341" x2="820" y2="419" marker-start="url(#ts)" marker-end="url(#te)"/>
+  <text class="al" x="828" y="376">who has what,</text><text class="al" x="828" y="389">who is behind</text>
+
+  <line class="thick" x1="831" y1="470" x2="858" y2="470" marker-end="url(#ke)"/>
+  <text class="al" x="845" y="541" text-anchor="middle" font-weight="700" fill="#3a0c1a">approve · discard · publish · assign</text>
+  <text class="al" x="845" y="556" text-anchor="middle">nothing Liz drafts reaches staff until a manager approves it</text>
+
+  <rect x="185" y="600" width="865" height="88" rx="8" fill="#fff9db" stroke="#e2d58c" stroke-width="1.2"/>
+  <text x="197" y="681" font-size="10" font-weight="700" fill="#7a6a1a" letter-spacing=".4">STATION GAMES: WHERE THE TRAINING HAPPENS</text>
+  <rect class="gm" x="200" y="612" width="150" height="50" rx="6"/><text class="pn" x="275" y="633">Pizza game</text><text class="ln" x="275" y="649">pizza station</text>
+  <rect class="gm" x="365" y="612" width="150" height="50" rx="6"/><text class="pn" x="440" y="633">Garnish game</text><text class="ln" x="440" y="649">expo line</text>
+  <rect class="gm" x="530" y="612" width="150" height="50" rx="6"/><text class="pn" x="605" y="633">Bar game</text><text class="ln" x="605" y="649">bar</text>
+  <rect class="out" x="695" y="612" width="165" height="50" rx="6"/><text class="pn" x="777" y="633">Stove game</text><text class="ln" x="777" y="649">pasta station · in progress</text>
+  <rect class="out" x="875" y="612" width="160" height="50" rx="6"/><text class="pn" x="955" y="633">Host game</text><text class="ln" x="955" y="649">host stand · in progress</text>
+
+  <line class="thin" x1="425" y1="600" x2="425" y2="341" marker-end="url(#te)"/>
+  <text class="al" x="417" y="480" text-anchor="end">every session</text><text class="al" x="417" y="493" text-anchor="end">and answer</text>
+
+  <text x="22" y="422" font-size="10" font-weight="700" fill="#555" letter-spacing=".4">ARROWS</text>
+  <line class="thin" x1="22" y1="440" x2="58" y2="440" marker-end="url(#te)"/><text class="al" x="66" y="444">information</text>
+  <line class="thick" x1="22" y1="462" x2="46" y2="462" marker-end="url(#ke)"/><text class="al" x="66" y="466">manager authority</text>
+  <line class="dash" x1="22" y1="484" x2="58" y2="484" marker-end="url(#te)"/><text class="al" x="66" y="488">outside Loojio</text>
+</svg>

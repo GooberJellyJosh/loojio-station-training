@@ -1,0 +1,9 @@
+stateDiagram-v2
+    direction LR
+    [*] --> Pending: Liz saves a draft
+    Pending --> Approved: A manager approves it
+    Pending --> Discarded: A manager discards it
+    Approved --> Undone: A manager undoes the approval
+    Approved --> [*]
+    Discarded --> [*]
+    Undone --> [*]
